@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Hydro Help – Water Supply Issue Reporting System",
+  "description": "A community-driven web app where residents can report water supply issues such as leakages, contamination, low pressure, or no water supply. It allows users to track their reports and administrators to manage and analyze issues.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
